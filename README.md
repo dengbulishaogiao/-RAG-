@@ -14,6 +14,13 @@
 数据库可视化：Attu
 
 
-前端运行--npm run dev
 
-后端运行--main.py文件
+使用步骤：
+
+1.打开Docker Desktop并连接
+
+2.在/backend/app/.env文件中填入大模型和嵌入模型的base_url和api_key
+
+3.前端运行--npm run dev
+
+4.后端运行--main.py文件
